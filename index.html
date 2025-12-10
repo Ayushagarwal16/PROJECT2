@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Glow & Shine Beauty Salon</title>
+
+    <!-- Simple CSS for basic design -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff7fb;
+        }
+
+        header {
+            background-color: blueviolet;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #e089ee;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d61b63;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ffd1e6;
+        }
+
+        h2 {
+            color: #d61b63;
+            margin-top: 0;
+        }
+
+        .services-list ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        .service-item {
+            margin-bottom: 10px;
+        }
+
+        /* Simple booking form style */
+        form label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        form input,
+        form select,
+        form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        form button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #d61b63;
+            border: none;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        form button:hover {
+            background-color: #b01550;
+        }
+
+        /* Simple gallery layout */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .gallery-item {
+            text-align: center;
+            border: 1px solid #ffd1e6;
+            padding: 10px;
+            border-radius: 8px;
+            background-color: #fff9fc;
+        }
+
+        .gallery-box {
+            width: 100%;
+            height: 120px;
+            background-color: #ffe0ec;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #b01550;
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #ff6fa3;
+            color: white;
+            margin-top: 20px;
+        }
+
+        .small-text {
+            font-size: 13px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Glow &amp; Shine Beauty Salon</h1>
+        <p>Your beauty, our passion ✨</p>
+    </header>
+
+    <!-- NAVIGATION LINKS -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Online Booking</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About Our Salon</h2>
+            <p>
+                Welcome to <strong>Glow &amp; Shine Beauty Salon</strong>, a relaxing place where we make you
+                look and feel your best. We offer professional beauty services, friendly staff, and a calm
+                atmosphere for all our clients.
+            </p>
+            <p class="small-text">
+                Timings: 10:00 AM – 8:00 PM (All days) &nbsp;|&nbsp; Location: City Center, Near Main Market
+            </p>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services">
+            <h2>Our Beauty Services</h2>
+            <div class="services-list">
+                <ul>
+                    <li class="service-item">
+                        <strong>Facial &amp; Skin Care</strong> – Deep cleansing, glow facials, anti-tan treatments.
+                    </li>
+                    <li class="service-item">
+                        <strong>Hair Styling &amp; Spa</strong> – Haircuts, hair spa, smoothening, coloring.
+                    </li>
+                    <li class="service-item">
+                        <strong>Makeup</strong> – Party makeup, bridal makeup, engagement look.
+                    </li>
+                    <li class="service-item">
+                        <strong>Hands &amp; Feet Care</strong> – Manicure, pedicure, nail art.
+                    </li>
+                    <li class="service-item">
+                        <strong>Waxing &amp; Threading</strong> – Full body waxing, eyebrow threading.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ONLINE BOOKING SECTION -->
+        <section id="booking">
+            <h2>Online Booking</h2>
+            <p>Fill this simple form to book your appointment. We will call you to confirm your slot.</p>
+
+            <!-- NOTE: This form does not actually send anywhere (no backend).
+                 It is only for project/demo purpose. -->
+            <form>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="phone">Mobile Number</label>
+                <input type="tel" id="phone" placeholder="Enter your mobile number" required>
+
+                <label for="email">Email (optional)</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="service">Select Service</label>
+                <select id="service" required>
+                    <option value="">-- Choose a service --</option>
+                    <option>Facial &amp; Skin Care</option>
+                    <option>Hair Styling &amp; Spa</option>
+                    <option>Party / Bridal Makeup</option>
+                    <option>Manicure / Pedicure</option>
+                    <option>Waxing &amp; Threading</option>
+                </select>
+
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" required>
+
+                <label for="time">Preferred Time</label>
+                <input type="time" id="time" required>
+
+                <label for="notes">Any special notes</label>
+                <textarea id="notes" rows="3" placeholder="Write your message (optional)"></textarea>
+
+                <button type="submit">Book Appointment</button>
+            </form>
+
+            <p class="small-text">
+                *This is a demo booking form for a college project. No real booking will be made.
+            </p>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section id="gallery">
+            <h2>Before &amp; After Gallery</h2>
+            <p>Here are some sample before-and-after transformations from our salon.</p>
+
+            <!-- Using simple boxes instead of real images.
+                 You can replace these with real <img> tags later. -->
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-box">
+                        Before – Hair Makeover
+                    </div>
+                    <div class="gallery-box">
+                        After – Smooth &amp; Shiny Hair
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-box">
+                        Before – No Makeup Look
+                    </div>
+                    <div class="gallery-box">
+                        After – Party Makeup
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-box">
+                        Before – Simple Nails
+                    </div>
+                    <div class="gallery-box">
+                        After – Nail Art &amp; Polish
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-box">
+                        Before – Dull Skin
+                    </div>
+                    <div class="gallery-box">
+                        After – Glow Facial
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p><strong>Address:</strong> Glow &amp; Shine Beauty Salon, City Center, Near Main Market</p>
+            <p><strong>Phone:</strong> +91-98765-43210</p>
+            <p><strong>Email:</strong> glowshine@salonexample.com</p>
+            <p class="small-text">
+                Follow us on Instagram: @glowshine_salon
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 Glow &amp; Shine Beauty Salon | Project Website for 1st Year End-Sem
+    </footer>
+
+</body>
+</html>
